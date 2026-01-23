@@ -1,0 +1,27 @@
+<svg width="500" height="600" viewBox="0 0 500 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="600" fill="#062A63"/>
+
+  <!-- Z Shape Top -->
+  <polygon points="120,80 250,80 120,210" fill="#ffffff"/>
+  <polygon points="250,80 380,80 250,210" fill="#ffffff"/>
+
+  <!-- Bottom triangles rotated 270° -->
+  <polygon points="120,210 250,340 120,340" fill="#ffffff" transform="rotate(270 185 275)"/>
+  <polygon points="250,210 380,340 250,340" fill="#ffffff" transform="rotate(270 315 275)"/>
+
+  <!-- Text -->
+  <text x="250" y="430" text-anchor="middle"
+        font-size="72" font-weight="700"
+        fill="#ffffff"
+        font-family="Arial, Helvetica, sans-serif">
+    ZOOM
+  </text>
+
+  <text x="250" y="490" text-anchor="middle"
+        font-size="36"
+        fill="#ffffff"
+        letter-spacing="2"
+        font-family="Arial, Helvetica, sans-serif">
+    AUDIO VISUALS
+  </text>
+</svg>
